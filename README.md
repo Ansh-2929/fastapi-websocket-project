@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PairProg – Real-Time Collaborative Coding Backend
 
 ## Overview
@@ -174,3 +175,6 @@ A: Run the server with `--reload` to see live errors in your terminal. Use `/doc
 
 **Q: Can I run the backend with Docker?**
 A: Yes. Add a `docker-compose.yml` as shown in advanced setup. Make sure all volumes, ports, and `.env` values are mapped correctly.
+=======
+# fastapi-websocket-project
+>>>>>>> f4c9a0706aaf39305205065e203505f82594a621
